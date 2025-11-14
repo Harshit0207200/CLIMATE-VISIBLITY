@@ -1,0 +1,31 @@
+flask
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+pymongo
+python-dotenv
+PyYAML
+boto3
+botocore
+from-root
+jinja2
+dill
+fastapi
+uvicorn
+python-multipart
+evidently
+xgboost
+numba
+httptools
+watchfiles
+websockets
+kneed
+imblearn
+pip-chill
+
+# REMOVE this because it does NOT exist:
+# database-connect
+
+-e .
